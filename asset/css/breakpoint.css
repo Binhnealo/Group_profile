@@ -1,0 +1,53 @@
+/* =========================
+         Desktop
+========================== */
+@media (max-width: 1281px) {
+  html {
+    font-size: 13px;
+  }
+}
+
+/* Desktop nhỏ / tablet */
+@media (max-width: 1300px) {
+  .group ul { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .group ul { grid-template-columns: repeat(3, 1fr); }
+  header h1 { font-size: 24px; padding: 12px; }
+  .group h2 { font-size: 20px; padding: 10px; }
+  .group ul li {font-size: 18px;}
+}
+/* Small tablet / large phone */
+@media (max-width: 768px) {
+  .group ul { grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 30px; }
+  .group ul li:hover { transform: translateY(-8px); }
+  .group-info .group-info-img img { max-width: 160px; border-radius: 20%; }
+  
+
+}
+/* Mobile */
+@media (max-width: 525px) {
+  header h1 {
+    font-size: 24px;
+    padding: 8px;
+  }
+  .group h2 {
+    font-size: 20px;
+  }
+  .group ul {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 14px;
+    margin-top: 20px;
+  }
+  .group ul li {
+    border-radius: 10px;
+  }
+  .group-info-img img{
+    border-radius: 20%;
+  }
+  /* giảm hiệu ứng dịch chuyển để không che khuất */
+  .group ul li:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
+  .group-info .group-info-img img { max-width: 140px; }
+}
